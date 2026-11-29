@@ -1,8 +1,10 @@
-import calcpkg.operation
-import calcpkg.geometry
+import pk_help
 
-print(calcpkg.operation.add(10, 20))  
-print(calcpkg.operation.multi(10,20))
+def get_input(prompt):
+  while True:
+    user_input=input(prompt).lower()
 
-print(calcpkg.geometry.triangle_area(30, 40))
-print(calcpkg.geometry.rectangle_area(30, 40))
+    if user_input=='help':
+      poker_help.show()
+      continue
+    return user_input
