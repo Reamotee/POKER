@@ -342,7 +342,6 @@ class Game:
             f"초기 자금 {self.initial_money:,}원",
             f"최종 자금 {self.player.money:,}원",
             f"수익 {profit:,}원",
-            f"------------------------------------",
         ]
         number = 1
         for data in self.history:
@@ -351,7 +350,7 @@ class Game:
             award = data[2]
             balance = data[3]
 
-            lines.append(f"{number}판: {result} | 팟 {pot:,}원 | 상금 {award:,}원 | 현재 소지금 {balance:,}원")
+            lines.append(f"{number}판: {result} | 팟 {pot:,}원 | 상금 {award:,}원 | 현재 소지금 {balance:,}원\n------------------------------------")
             number += 1
         report = "\n".join(lines)
         print(report)
