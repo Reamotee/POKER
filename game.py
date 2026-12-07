@@ -336,12 +336,13 @@ class Game:
         profit = self.player.money - self.initial_money
         win_rate = 100 * wins / len(self.history) if self.history else 0
         lines = [
-            "텍사스 홀덤 최종 결과",
+            "----------텍사스 홀덤 최종 결과----------",
             f"승리 {wins}회 / 패배 {outcomes.count('패배')}회 / 무승부 {outcomes.count('무승부')}회",
             f"승률: {win_rate:.2f}%",
             f"초기 자금 {self.initial_money:,}원",
             f"최종 자금 {self.player.money:,}원",
             f"수익 {profit:,}원",
+            f"------------------------------------",
         ]
         number = 1
         for data in self.history:
