@@ -350,7 +350,7 @@ class Game:
             award = data[2]
             balance = data[3]
 
-            lines.append(f"{number}판: {result} | 팟 {pot:,}원 | 상금 {award:,}원 | 현재 소지금 {balance:,}원\n------------------------------------")
+            lines.append(f"{number}판: {result} | 팟 {pot:,}원 | 상금 {award:,}원 | 현재 소지금 {balance:,}원")
             number += 1
         report = "\n".join(lines)
         print(report)
