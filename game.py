@@ -358,7 +358,7 @@ class Game:
 
     def save_result(self, report):
         with open("result.txt", "a", encoding="utf-8") as f:
-            f.write(report)
+            f.write(report,'------------------------------------')
 
     def start(self):
         print("텍사스 홀덤 시작")
