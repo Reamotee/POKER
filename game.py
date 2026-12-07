@@ -357,7 +357,7 @@ class Game:
         return report
 
     def save_result(self, report):
-        with open("result.txt", "w", encoding="utf-8") as f:
+        with open("result.txt", "a", encoding="utf-8") as f:
             f.write(report)
 
     def start(self):
