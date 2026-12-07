@@ -259,7 +259,7 @@ class Game:
         self.computer.bet = 0
 
     def showdown(self):
-        print("===쇼다운===")
+        print("==========쇼다운==========")
         print("컴퓨터의 카드는:", self._format_cards(self.computer.hand))
         self.show_cards()
 
